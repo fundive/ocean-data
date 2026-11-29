@@ -4,7 +4,7 @@
 ocean-data projects.**
 
 Every record in the four community projects is keyed on a dive site, and
-Almanac sightings and Coral Tracker colonies are keyed on a species:
+Almanac sightings are keyed on a species:
 
 - [Almanac](https://github.com/fundive/almanac): conditions and wildlife
 - [Bathymetry](https://github.com/fundive/bathymetry): 3D seafloor maps
@@ -38,6 +38,10 @@ This repository is where they move to. It will hold:
 - review, so new entries are checked and duplicates merged before they are
   shared;
 - open-data exports of both catalogs.
+
+One design question comes first: the dive-site catalog is shop data as well.
+A shop's events point at its dive sites, so each shop either keeps its local
+sites linked to their central entries, or reads the central catalog directly.
 
 ## Hosting
 
