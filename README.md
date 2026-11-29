@@ -39,6 +39,12 @@ This repository is where they move to. It will hold:
   shared;
 - open-data exports of both catalogs.
 
+**Seed data.** [`seed/dive-sites-taiwan.json`](seed/dive-sites-taiwan.json)
+is the starting point for the dive-site catalog: the nineteen Taiwan dive sites
+the Fun Divers Taiwan website lists, each with its English, Traditional Chinese
+and Japanese names, region, coordinates, shore or boat entry and a one-line
+description. The same list seeds FunDive's local development database.
+
 One design question comes first: the dive-site catalog is shop data as well.
 A shop's events point at its dive sites, so each shop either keeps its local
 sites linked to their central entries, or reads the central catalog directly.
