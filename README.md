@@ -54,6 +54,12 @@ One design question comes first: the dive-site catalog is shop data as well.
 A shop's events point at its dive sites, so each shop either keeps its local
 sites linked to their central entries, or reads the central catalog directly.
 
+## Documentation
+
+- [docs/data-model.md](docs/data-model.md): what Ocean Data records today, as built inside FunDive
+- [docs/roadmap.md](docs/roadmap.md): the move to this repository's central database, and the open design questions
+- [CONTRIBUTING.md](CONTRIBUTING.md): license, sign-off, and where changes go today
+
 ## Hosting
 
 The central database will be run by the FunDive project, and
