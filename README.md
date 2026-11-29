@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-on-dark.svg">
+  <img src="assets/logo-on-light.svg" alt="FunDive Ocean Data" width="560">
+</picture>
+
 # FunDive Ocean Data
 
 **The shared dive-site and species catalogs behind FunDive's crowdsourced
