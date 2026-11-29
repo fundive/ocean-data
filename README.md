@@ -1,0 +1,58 @@
+# FunDive Ocean Data
+
+**The shared dive-site and species catalogs behind FunDive's crowdsourced
+ocean-data projects.**
+
+Every record in the four community projects is keyed on a dive site, and
+Almanac sightings and Coral Tracker colonies are keyed on a species:
+
+- [Almanac](https://github.com/fundive/almanac): conditions and wildlife
+- [Bathymetry](https://github.com/fundive/bathymetry): 3D seafloor maps
+- [Coral Tracker](https://github.com/fundive/coral-tracker): coral health
+- [Trash Tracker](https://github.com/fundive/trash-tracker): marine trash
+
+Ocean Data holds one copy of each catalog, so that a site or a species means
+the same thing in all four records:
+
+- **Dive sites:** every place divers record observations, with names in each
+  supported language, an optional location, and matching so the same site
+  entered twice, or in two languages, becomes one.
+- **Species:** one entry per organism, keyed on its scientific name, with any
+  number of common names per language. A diver can record at the finest level
+  they can honestly reach ("a ray", or *Mobula alfredi*), and a sighting filed
+  in Chinese, English or Japanese counts as the same animal.
+
+It is not a homepage feature of its own. It exists to serve the other four
+projects and the [FunDive](https://github.com/fundive/fundive) deployments that
+contribute to them.
+
+## Status
+
+**Planning.** Both catalogs work today, but inside FunDive: as the
+`dive_sites`, `taxa` and `taxon_names` tables, in each shop's own database.
+This repository is where they move to. It will hold:
+
+- the schema and migrations for the central catalog database;
+- the API the four projects and FunDive deployments read from, and through
+  which divers propose new sites and species;
+- review, so new entries are checked and duplicates merged before they are
+  shared;
+- open-data exports of both catalogs.
+
+## Hosting
+
+The central database is run by the FunDive project. Its hosting costs are
+currently covered by [Fun Divers Taiwan](https://www.fundiverstw.com), the
+Taipei dive shop that field-tests FunDive.
+
+## License
+
+Copyright (C) 2026 Eric Odle and FunDive contributors
+
+The code is free software under the **GNU Affero General Public License,
+version 3 or later** (`AGPL-3.0-or-later`); see [LICENSE](LICENSE). The license
+for the published data is still to be decided.
+
+Contributions are welcome. Commits are signed off under the
+[Developer Certificate of Origin](https://developercertificate.org/)
+(`git commit -s`), as in the main FunDive repository.
