@@ -48,9 +48,8 @@ catalog here needs a design decision first; see [roadmap.md](roadmap.md).
 dive sites as listed on the Fun Divers Taiwan website, each with English,
 Traditional Chinese and Japanese names, region, coordinates, shore or boat
 entry and a one-line description. FunDive loads the same list into its local
-development database (`supabase/seeds/dive-sites-taiwan.sql`, on branch
-`modular-ocean-features`, [pull request #1](https://github.com/fundive/fundive/pull/1),
-not yet merged).
+development database (`supabase/seeds/dive-sites-taiwan.sql`, added in
+[pull request #1](https://github.com/fundive/fundive/pull/1)).
 
 ## Species catalog
 
